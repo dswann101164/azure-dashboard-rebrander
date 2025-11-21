@@ -1,0 +1,12 @@
+# Output files
+ARI_FullDark_*.xlsx
+
+# Temp files
+*.tmp
+~$*.xlsx
+
+# Personal logos (users should add their own)
+logo.png
+
+# ARI reports
+AzureResourceInventory_Report_*.xlsx
